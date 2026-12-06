@@ -385,6 +385,20 @@ html[dir=rtl] .hero-grid{text-align:right}
 .info .ico .i{width:22px;height:22px}
 .wa{background:var(--grad);box-shadow:0 12px 28px rgba(15,157,148,.4)}
 .wa::before{background:var(--grad)}
+
+.value{padding:0}
+.value .vimg{margin:0;position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--mint)}
+.value .vimg img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .6s}
+.value .vimg::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(15,157,148,0) 45%,rgba(10,125,118,.55));opacity:0;transition:opacity .5s}
+.value .vimg::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.5) 50%,transparent 65%);transform:translateX(-130%);transition:transform .9s ease}
+.value:hover .vimg img{transform:scale(1.12);filter:saturate(1.12)}
+.value:hover .vimg::before{opacity:1}
+.value:hover .vimg::after{transform:translateX(130%)}
+.value .ico{margin:-29px 0 0 28px;position:relative;z-index:3;box-shadow:0 10px 24px rgba(18,49,61,.14);border:3px solid #fff}
+.value h3{margin:16px 28px 8px}
+.value p{margin:0 28px 30px}
+html[dir=rtl] .value .ico{margin:-29px 28px 0 0}
+@media (prefers-reduced-motion:reduce){.value .vimg img,.value .vimg::after{transition:none}}
 </style>
 </head>
 <body>
@@ -488,12 +502,12 @@ html[dir=rtl] .hero-grid{text-align:right}
     </div>
     <figure class="vbanner rv"><img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1400&q=85" alt="طبيب يرعى مريضاً – مورّد منتجات رعاية صحية يخدم العراق والشركاء الأوروبيين" loading="lazy"/></figure>
     <div class="value-grid">
-      <article class="value rv"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg></div><h3>التميّز</h3><p>نسعى إلى خدمة موثوقة ومعايير مهنية عالية.</p></article>
-      <article class="value rv d1"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></div><h3>النزاهة</h3><p>بناء علاقات تجارية تقوم على الشفافية والسلوك الأخلاقي.</p></article>
-      <article class="value rv d2"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg></div><h3>الالتزام</h3><p>التركيز على شركاء الرعاية الصحية والعملاء واحتياجات المرضى.</p></article>
-      <article class="value rv"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></div><h3>المساءلة</h3><p>تحمّل المسؤولية والوفاء بالالتزامات التجارية.</p></article>
-      <article class="value rv d1"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></div><h3>العمل الجماعي</h3><p>التعاون مع الشركاء لخلق فرص مستدامة.</p></article>
-      <article class="value rv d2"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-heart"/></svg></div><h3>الإنسانية</h3><p>وضع الرعاية الصحية الأفضل والإنسان في صميم رسالتنا.</p></article>
+      <article class="value rv"><figure class="vimg"><img src="../images/hawa-baghdad-pharmaceutical-excellence-quality-iraq.webp" alt="درع التميز والجودة الدوائية – مورّد أدوية موثوق في العراق" width="800" height="450" loading="lazy"/></figure><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg></div><h3>التميّز</h3><p>نسعى إلى خدمة موثوقة ومعايير مهنية عالية.</p></article>
+      <article class="value rv d1"><figure class="vimg"><img src="../images/hawa-baghdad-pharmaceutical-integrity-trust-iraq.webp" alt="النزاهة والثقة في توزيع الأدوية – مورّد أدوية في العراق" width="800" height="450" loading="lazy"/></figure><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></div><h3>النزاهة</h3><p>بناء علاقات تجارية تقوم على الشفافية والسلوك الأخلاقي.</p></article>
+      <article class="value rv d2"><figure class="vimg"><img src="../images/hawa-baghdad-healthcare-commitment-compliance-baghdad.webp" alt="الالتزام بشركاء الرعاية الصحية والامتثال – موزّع أدوية في بغداد" width="800" height="450" loading="lazy"/></figure><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg></div><h3>الالتزام</h3><p>التركيز على شركاء الرعاية الصحية والعملاء واحتياجات المرضى.</p></article>
+      <article class="value rv"><figure class="vimg"><img src="../images/hawa-baghdad-pharmaceutical-warehouse-accountability-iraq.webp" alt="فحص المخزون الدوائي والمساءلة في مستودع مستلزمات طبية في العراق" width="800" height="450" loading="lazy"/></figure><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></div><h3>المساءلة</h3><p>تحمّل المسؤولية والوفاء بالالتزامات التجارية.</p></article>
+      <article class="value rv d1"><figure class="vimg"><img src="../images/hawa-baghdad-pharmaceutical-teamwork-partnership-iraq.webp" alt="فريق دوائي وصحي يتعاون مع الشركاء – هوى بغداد" width="800" height="450" loading="lazy"/></figure><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></div><h3>العمل الجماعي</h3><p>التعاون مع الشركاء لخلق فرص مستدامة.</p></article>
+      <article class="value rv d2"><figure class="vimg"><img src="../images/hawa-baghdad-pharmacist-patient-care-humanity-iraq.webp" alt="صيدلانية ترعى مريضة – رعاية صحية إنسانية في العراق" width="800" height="450" loading="lazy"/></figure><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-heart"/></svg></div><h3>الإنسانية</h3><p>وضع الرعاية الصحية الأفضل والإنسان في صميم رسالتنا.</p></article>
     </div>
   </div>
 </section>
@@ -754,12 +768,12 @@ html[dir=rtl] .hero-grid{text-align:right}
     </div>
     <figure class="vbanner rv"><img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1400&q=85" alt="Healthcare professional caring for a patient - healthcare products supplier serving Iraq and Europe partners" loading="lazy"/></figure>
     <div class="value-grid">
-      <article class="value rv"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg></div><h3>Excellence</h3><p>Working towards dependable service and high professional standards.</p></article>
-      <article class="value rv d1"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></div><h3>Integrity</h3><p>Building business relationships through transparency and ethical conduct.</p></article>
-      <article class="value rv d2"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg></div><h3>Commitment</h3><p>Staying focused on healthcare partners, customers and patient needs.</p></article>
-      <article class="value rv"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></div><h3>Accountability</h3><p>Taking ownership of responsibilities and business commitments.</p></article>
-      <article class="value rv d1"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></div><h3>Teamwork</h3><p>Collaborating with partners to create sustainable opportunities.</p></article>
-      <article class="value rv d2"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-heart"/></svg></div><h3>Humanity</h3><p>Keeping better healthcare and people at the heart of our purpose.</p></article>
+      <article class="value rv"><figure class="vimg"><img src="../images/hawa-baghdad-pharmaceutical-excellence-quality-iraq.webp" alt="Pharmaceutical quality excellence award shield - trusted pharma supplier in Iraq" width="800" height="450" loading="lazy"/></figure><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg></div><h3>Excellence</h3><p>Working towards dependable service and high professional standards.</p></article>
+      <article class="value rv d1"><figure class="vimg"><img src="../images/hawa-baghdad-pharmaceutical-integrity-trust-iraq.webp" alt="Integrity and trust in pharmaceutical distribution - ethical pharma supplier in Iraq" width="800" height="450" loading="lazy"/></figure><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></div><h3>Integrity</h3><p>Building business relationships through transparency and ethical conduct.</p></article>
+      <article class="value rv d2"><figure class="vimg"><img src="../images/hawa-baghdad-healthcare-commitment-compliance-baghdad.webp" alt="Commitment to healthcare partners and compliance - pharmaceutical distributor in Baghdad" width="800" height="450" loading="lazy"/></figure><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg></div><h3>Commitment</h3><p>Staying focused on healthcare partners, customers and patient needs.</p></article>
+      <article class="value rv"><figure class="vimg"><img src="../images/hawa-baghdad-pharmaceutical-warehouse-accountability-iraq.webp" alt="Pharmaceutical stock inspection and accountability in a medical supply warehouse in Iraq" width="800" height="450" loading="lazy"/></figure><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></div><h3>Accountability</h3><p>Taking ownership of responsibilities and business commitments.</p></article>
+      <article class="value rv d1"><figure class="vimg"><img src="../images/hawa-baghdad-pharmaceutical-teamwork-partnership-iraq.webp" alt="Pharmaceutical and healthcare team collaborating with partners - Hawa Baghdad" width="800" height="450" loading="lazy"/></figure><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></div><h3>Teamwork</h3><p>Collaborating with partners to create sustainable opportunities.</p></article>
+      <article class="value rv d2"><figure class="vimg"><img src="../images/hawa-baghdad-pharmacist-patient-care-humanity-iraq.webp" alt="Pharmacist caring for a patient - human-centred healthcare in Iraq" width="800" height="450" loading="lazy"/></figure><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-heart"/></svg></div><h3>Humanity</h3><p>Keeping better healthcare and people at the heart of our purpose.</p></article>
     </div>
   </div>
 </section>
