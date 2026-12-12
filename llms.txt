@@ -1,0 +1,24 @@
+# Hawa Baghdad Pharmaceutical Scientific Bureau
+
+> Hawa Baghdad Pharmaceutical Scientific Bureau is a pharmaceutical, medical and healthcare product distributor and supplier based in Baghdad, Iraq. Established in 2013, it works with European and Asian partners and supplies healthcare channels in Iraq, including pharmacies, hospitals and healthcare professionals. Website: https://hawabaghadadpharma.com/
+
+Key facts:
+- Business: pharmaceutical, medical and healthcare product distribution and supply
+- Head office: Korada – Mashah – 128, Baghdad, Iraq
+- Phone / WhatsApp: +964 7708833111
+- Email: info@hawabaghadadpharma.com
+- Established: 2013
+- Regions: Iraq (head office in Baghdad), Asia, Europe
+- Partners: GMA Pharma (Turkey), Sidefarma (Portugal), Ruxall, Apotheker Pharma BV (Netherlands), Medcell Pharma
+- Languages: English and Arabic
+- Enquiries: product enquiry, distribution partnership, business cooperation and general enquiry via the website form or WhatsApp
+
+## Main pages
+
+- [Home (English)](https://hawabaghadadpharma.com/): Company overview, values, product categories, partner network, presence and FAQ
+- [Arabic home page](https://hawabaghadadpharma.com/ar/): Arabic version of the website, same content
+
+## Optional
+
+- [Full text version for AI assistants](https://hawabaghadadpharma.com/llms-full.txt): Business details, FAQ and page content in one file
+- [Sitemap](https://hawabaghadadpharma.com/sitemap.xml): All pages and images

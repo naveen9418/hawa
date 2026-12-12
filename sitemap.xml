@@ -1,31 +1,93 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://hawabaghadadpharma.com/</loc>
     <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://hawabaghadadpharma.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://hawabaghadadpharma.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hawabaghadadpharma.com/"/>
-    <image:image><image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-pharmaceutical-supplier-iraq.jpg</image:loc></image:image>
-    <image:image><image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-pharmaceutical-excellence-quality-iraq.webp</image:loc></image:image>
-    <image:image><image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-pharmaceutical-integrity-trust-iraq.webp</image:loc></image:image>
-    <image:image><image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-healthcare-commitment-compliance-baghdad.webp</image:loc></image:image>
-    <image:image><image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-pharmaceutical-warehouse-accountability-iraq.webp</image:loc></image:image>
-    <image:image><image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-pharmaceutical-teamwork-partnership-iraq.webp</image:loc></image:image>
-    <image:image><image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-pharmacist-patient-care-humanity-iraq.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://hawabaghadadpharma.com/og-image.jpg</image:loc>
+      <image:title>Hawa Baghdad Pharmaceutical Scientific Bureau logo</image:title>
+      <image:caption>Hawa Baghdad Pharmaceutical Scientific Bureau logo, pharmaceutical supplier and distributor in Baghdad, Iraq</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-pharmaceutical-supplier-iraq.jpg</image:loc>
+      <image:title>Pharmacy counter stocked by Hawa Baghdad</image:title>
+      <image:caption>Pharmacy counter in Iraq stocked with pharmaceutical products from Hawa Baghdad, pharma supplier and distributor</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-pharmaceutical-excellence-quality-iraq.webp</image:loc>
+      <image:title>Pharmaceutical excellence and quality</image:title>
+      <image:caption>Pharmaceutical quality excellence award shield, trusted pharma supplier in Iraq</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-pharmaceutical-integrity-trust-iraq.webp</image:loc>
+      <image:title>Integrity and trust</image:title>
+      <image:caption>Integrity and trust in pharmaceutical distribution, ethical pharma supplier in Iraq</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-healthcare-commitment-compliance-baghdad.webp</image:loc>
+      <image:title>Healthcare commitment and compliance</image:title>
+      <image:caption>Commitment to healthcare partners and compliance, pharmaceutical distributor in Baghdad</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-pharmaceutical-warehouse-accountability-iraq.webp</image:loc>
+      <image:title>Warehouse stock accountability</image:title>
+      <image:caption>Pharmaceutical stock inspection and accountability in a medical supply warehouse in Iraq</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-pharmaceutical-teamwork-partnership-iraq.webp</image:loc>
+      <image:title>Teamwork and partnership</image:title>
+      <image:caption>Pharmaceutical and healthcare team collaborating with partners, Hawa Baghdad</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-pharmacist-patient-care-humanity-iraq.webp</image:loc>
+      <image:title>Pharmacist caring for a patient</image:title>
+      <image:caption>Pharmacist caring for a patient, human-centred healthcare in Iraq</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hawabaghadadpharma.com/images/gma-pharma-partner-iraq-distributor.png</image:loc>
+      <image:title>GMA Pharma logo</image:title>
+      <image:caption>GMA Pharma logo, European pharmaceutical partner of Hawa Baghdad</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hawabaghadadpharma.com/images/sidefarma-pharma-partner-iraq-distributor.png</image:loc>
+      <image:title>Sidefarma logo</image:title>
+      <image:caption>Sidefarma Portugal logo, pharmaceutical manufacturer partner of Hawa Baghdad</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hawabaghadadpharma.com/images/ruxall-pharma-partner-iraq-distributor.png</image:loc>
+      <image:title>Ruxall logo</image:title>
+      <image:caption>Ruxall logo, pharmaceutical partner of Hawa Baghdad</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hawabaghadadpharma.com/images/apotheker-pharma-partner-iraq-distributor.png</image:loc>
+      <image:title>Apotheker Pharma logo</image:title>
+      <image:caption>Apotheker Pharma BV Netherlands logo, pharma partner of Hawa Baghdad</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hawabaghadadpharma.com/images/medcell-pharma-partner-iraq-distributor.png</image:loc>
+      <image:title>Medcell Pharma logo</image:title>
+      <image:caption>Medcell Pharma logo, pharmaceutical partner of Hawa Baghdad</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hawabaghadadpharma.com/ar/</loc>
     <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://hawabaghadadpharma.com/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://hawabaghadadpharma.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hawabaghadadpharma.com/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hawabaghadadpharma.com/"/>
-    <image:image><image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-pharmaceutical-supplier-iraq.jpg</image:loc></image:image>
-    <image:image><image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-pharmaceutical-excellence-quality-iraq.webp</image:loc></image:image>
-    <image:image><image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-pharmaceutical-integrity-trust-iraq.webp</image:loc></image:image>
-    <image:image><image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-healthcare-commitment-compliance-baghdad.webp</image:loc></image:image>
-    <image:image><image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-pharmaceutical-warehouse-accountability-iraq.webp</image:loc></image:image>
-    <image:image><image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-pharmaceutical-teamwork-partnership-iraq.webp</image:loc></image:image>
-    <image:image><image:loc>https://hawabaghadadpharma.com/images/hawa-baghdad-pharmacist-patient-care-humanity-iraq.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://hawabaghadadpharma.com/og-image.jpg</image:loc>
+      <image:title>Hawa Baghdad Pharmaceutical Scientific Bureau logo (Arabic)</image:title>
+      <image:caption>Hawa Baghdad Pharmaceutical Scientific Bureau logo (Arabic version), pharmaceutical supplier in Baghdad, Iraq</image:caption>
+    </image:image>
   </url>
 </urlset>
